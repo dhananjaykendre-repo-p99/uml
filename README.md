@@ -44,6 +44,7 @@ flowchart LR
 
 ```mermaid
 classDiagram
+
     class User {
         +String userId
         +String name
@@ -80,9 +81,9 @@ classDiagram
         +createDashboard()
     }
 
-    User --> QueryProcessor : submits query
-    QueryProcessor --> AIEngine : sends prompt
-    AIEngine --> DatabaseManager : executes SQL
-    DatabaseManager --> Visualization : provides data
+    User "+1..*" --> "+1..*" QueryProcessor : submits query
+    QueryProcessor "+1" --> "+1" AIEngine : sends prompt
+    AIEngine "+1" --> "+1" DatabaseManager : executes SQL
+    DatabaseManager "+1..*" --> "+1..*" Visualization : provides data
 ```
 
