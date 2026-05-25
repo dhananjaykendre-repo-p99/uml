@@ -1,5 +1,6 @@
-# uml
+#CLASS DIAGRAM
 
+```mermaid
 classDiagram
     class User {
         +String userId
@@ -41,3 +42,4 @@ classDiagram
     QueryProcessor --> AIEngine : sends prompt
     AIEngine --> DatabaseManager : executes SQL
     DatabaseManager --> Visualization : provides data
+```
