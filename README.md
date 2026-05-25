@@ -1,3 +1,45 @@
+#USE CASE DIAGRAM
+
+```mermaid
+flowchart LR
+
+    %% Actors
+    User([User])
+    Admin([Admin])
+    AI[AI LLM]
+
+    %% System Boundary
+    subgraph QueryTalkAI [QueryTalk AI]
+
+        UC1((Connect Database))
+        UC2((Prompt))
+        UC3((Generate SQL Query))
+        UC4((View Generated SQL Query))
+        UC5((Run Query))
+        UC6((Visualize Results))
+        UC7((Manage DB Connections and User))
+
+    end
+
+    %% User interactions
+    User --> UC1
+    User --> UC2
+    User --> UC4
+    User --> UC6
+
+    %% AI interactions
+    UC2 --> AI
+    AI --> UC3
+    AI --> UC5
+
+    %% Admin interactions
+    Admin --> UC7
+
+    %% Include relationships
+    UC3 -. "<<include>>" .-> UC4
+    UC4 -. "<<include>>" .-> UC5
+```
+
 #CLASS DIAGRAM
 
 ```mermaid
@@ -43,3 +85,4 @@ classDiagram
     AIEngine --> DatabaseManager : executes SQL
     DatabaseManager --> Visualization : provides data
 ```
+
