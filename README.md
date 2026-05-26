@@ -1,4 +1,4 @@
-#USE CASE DIAGRAM
+# USE CASE DIAGRAM
 
 ```mermaid
 flowchart LR
@@ -40,7 +40,10 @@ flowchart LR
     UC4 -. "<<include>>" .-> UC5
 ```
 
-#CLASS DIAGRAM
+
+
+
+# CLASS DIAGRAM
 
 ```mermaid
 classDiagram
@@ -86,4 +89,20 @@ classDiagram
     AIEngine "+1" --> "+1" DatabaseManager : executes SQL
     DatabaseManager "+1..*" --> "+1..*" Visualization : provides data
 ```
+
+
+
+
+
+
+# Activity Diagram
+![alt text](<activity diagram.drawio.png>)
+
+
+
+
+
+
+# Component Diagram
+![alt text](<component diagram.png>)
 
