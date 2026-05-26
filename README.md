@@ -106,3 +106,5 @@ classDiagram
 # Component Diagram
 ![alt text](<component diagram.png>)
 
+# Deployment Diagram
+![alt text](<deployment diagram.png>)
